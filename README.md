@@ -94,6 +94,7 @@
 | **[Tekton](tools/Tekton)**                                                 | Cloud-native CI/CD framework for creating pipelines on Kubernetes.                                                                          |
 | **[Travis CI](tools/Travis-CI)**                                           | Hosted continuous integration service for testing and deploying projects hosted on GitHub.                                                  |
 | **[werf](tools/werf)**                                                     | Open Source CI/CD tool for building Docker images & deploying them to Kubernetes using a GitOps approach.                                   |
+| **[Worre](tools/Worre)** | Windows dashboard for Azure Pipelines deployment history and pending approvals. |
 | **[Zuul](tools/Zuul)**                                                     | Drives continuous integration, delivery, and deployment systems with a focus on project gating.                                             |
 
 ## Container Technologies
