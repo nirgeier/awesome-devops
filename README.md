@@ -230,6 +230,7 @@
 | **[OverOps](tools/OverOps)** | OverOps provides Automated Root Cause (ARC) analysis to reduce the time to identify and fix critical production application errors. |
 | **[PCP (Performance Co-Pilot)](tools/PCP)** | System performance analysis toolkit. |
 | **[Phare](tools/Phare)** | Free 100k monitoring events per months, 30s intervals, unlimited users, incident management, and sleek status pages. |
+| **[probectl](tools/probectl)** | Network monitoring with active probes, BGP, flows and device telemetry. |
 | **[Prometheus](tools/Prometheus)** | Open-source monitoring and alerting toolkit with powerful query language and time-series database. |
 | **[Screpy](tools/Screpy)** | Screpy is a web analyzer and monitoring tool. Its powered by Google Lighthouse. |
 | **[Sematext Cloud](tools/Sematext-Cloud)** | Infrastructure and log monitoring with service and log auto-discovery. Basic plan is free. |
@@ -289,6 +290,7 @@
 | **[SonarQube](tools/SonarQube)** | Platform for continuous inspection of code quality and security vulnerabilities. |
 | **[Snyk](tools/Snyk)** | Developer security platform for finding and fixing vulnerabilities in code and dependencies. |
 | **[Trivy](tools/Trivy)** | Open-source vulnerability scanner for containers and other artifacts. |
+| **[trstctl](tools/trstctl)** | Self-hosted certificate and machine identity lifecycle management. |
 | **[Vault](tools/Vault)** | HashiCorp's tool for secrets management, encryption as a service, and privileged access management. |
 
 ## Artifact Management

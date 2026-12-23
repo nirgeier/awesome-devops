@@ -1,0 +1,3 @@
+tool_path,svg,status
+tools/probectl,logos/probectl.svg,exists
+tools/trstctl,logos/trstctl.svg,exists
