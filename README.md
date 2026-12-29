@@ -249,6 +249,7 @@
 | **[Uptime Kuma](tools/Uptime-Kuma)** | An easy-to-use self-hosted monitoring tool. |
 | **[UptimeRobot](tools/UptimeRobot)** | Free for 50 monitors, checked every 5 minutes. |
 | **[Zabbix](tools/Zabbix)** | Enterprise-class monitoring solution for networks, servers, and applications. |
+| **[ZeroLog Monitoring Converter](tools/ZeroLog-Monitoring-Converter)** | Local-first Rust/WebAssembly monitoring and alerting config converter across Prometheus, Zabbix, PRTG, Checkmk, Nagios, Icinga, and Grafana. |
 
 ## Logging
 
