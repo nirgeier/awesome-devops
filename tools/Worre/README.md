@@ -14,7 +14,7 @@ Worre is a Windows dashboard for Azure DevOps Services. It shows the last deploy
 
 ## Getting Started
 
-Install the Windows x64 preview and choose the sample workspace, or connect an authorized project using YAML deployment jobs that target Environments. To check a real release, compare the latest completed deployment in Azure DevOps with the corresponding cell in Worre.
+On Windows x64, [install the desktop preview](https://worre.dev/download/windows). On Ubuntu 24.04 or Debian 12 x64, [install the CLI](https://worre.dev/docs/cli/#install-on-ubuntu-or-debian) and run `worre-cli`. Choose a project you can access that uses YAML deployment jobs targeting Azure DevOps Environments. To check a real release, compare the latest completed deployment in Azure DevOps with the corresponding cell in Worre.
 
 ## Resources
 
